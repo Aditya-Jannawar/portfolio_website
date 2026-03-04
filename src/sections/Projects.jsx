@@ -7,13 +7,13 @@ const projects = [
         title: "Stock Advisor AI",
         description: "FastAPI backend for stock insights using RAG and Groq LLM. Provides market interpretation, forecasting explanations, and summary insights.",
         tags: ["FastAPI", "RAG", "Groq LLM", "PostgreSQL", "Azure"],
-        links: { demo: "#", github: "#" },
+        links: { demo: "#", github: "https://github.com/Aditya-Jannawar/stock-advisor" },
     },
     {
         title: "X-Ray Report Generator",
         description: "Generative AI model (CNN-GRU Encoder-Decoder) converting X-ray images to diagnostic text reports with high consistency.",
         tags: ["TensorFlow", "CNN", "GRU", "Medical AI"],
-        links: { demo: "#", github: "#" },
+        links: { demo: "#", github: "https://github.com/Aditya-Jannawar/Generative-AI-Model-for-X-Ray-Report-Generation-using-CNN-GRU-Encoder-Decoder" },
     },
     {
         title: "OCR Document Intelligence",
